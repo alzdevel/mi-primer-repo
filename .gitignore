@@ -1,0 +1,13 @@
+# Ignorar archivos de configuración con contraseñas
+config_local.php
+
+# Ignorar archivos temporales
+*.tmp
+*.log
+
+# Ignorar carpeta de vendor (Composer)
+vendor/
+
+# Ignorar carpetas del sistema
+.DS_Store
+Thumbs.db
